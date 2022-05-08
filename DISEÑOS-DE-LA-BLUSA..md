@@ -1,0 +1,17 @@
+
+#### **PIEZAS DEL LA BLUSA:**
+
+![279069881_979482176050720_4136957627944948347_n (2)](https://user-images.githubusercontent.com/98348664/167320038-51721e28-f79a-4a8d-9436-94e67c76a501.jpg)
+
+#### **DISEÑO DE LA BLUSA:**
+
+![277188734_1005337649975831_5044167668181993963_n (2)](https://user-images.githubusercontent.com/98348664/167320046-7e1d19f6-bb40-4ce1-8a8d-f5a973825592.jpg)
+
+#### **DISEÑO 2D:**
+
+![276228391_255244773452986_8933839582448483155_n (2)](https://user-images.githubusercontent.com/98348664/167320050-8a4b999a-5a20-446b-a947-9768588d0b7c.jpg)
+
+#### **DISEÑO 3D:**
+
+![279663146_379829124158335_7692923728580301106_n (2)](https://user-images.githubusercontent.com/98348664/167320055-d69d7839-860b-4bc5-b5a9-c0b6a58db3be.jpg)
+
