@@ -4,7 +4,7 @@
 ## SESTO GRADO HASTA SECTIMO  
  Valentina Rodríguez, Michelle Arroyabe, Juan David Zuluaga, Mariana Kaory, Natasha, Juan Diego Chalarca ETC...
 ## OCTAVO GRADO 
- *Daniela Leon
+* Daniela Leon
 ## NOVENO GRADO
 * Daniela Leon, Alexis, Maikel, Tatiana, Anyeline, Mariangel, Dania, Samuel ETC...
 
