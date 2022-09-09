@@ -3,7 +3,7 @@
 * Santiago,  Estrella, Salome, Didier, Leonardo, Marisol, Valentina Rodríguez, Michelle Arroyabe, Juan David Zuluaga, Mariana Kaory, Natasha    
 ## SESTO GRADO HASTA SECTIMO  
  Valentina Rodríguez, Michelle Arroyabe, Juan David Zuluaga, Mariana Kaory, Natasha, Juan Diego Chalarca ETC...
-## OCTAVO GARDO 
+## OCTAVO GRADO 
  *Daniela Leon
 ## NOVENO GRADO
 * Daniela Leon, Alexis, Maikel, Tatiana, Anyeline, Mariangel, Dania, Samuel ETC...
