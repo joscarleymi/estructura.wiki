@@ -1,9 +1,9 @@
 #LEIDY TORREGLOSA 
-##PRIMER GRADO HASTA QUINTO 
+## PRIMER GRADO HASTA QUINTO 
 * Santiago,  Estrella, Salome, Didier, Leonardo, Marisol, Valentina Rodríguez, Michelle Arroyabe, Juan David Zuluaga, Mariana Kaory, Natasha    
-##SESTO GRADO HASTA SECTIMO  
+## SESTO GRADO HASTA SECTIMO  
  Valentina Rodríguez, Michelle Arroyabe, Juan David Zuluaga, Mariana Kaory, Natasha, Juan Diego Chalarca ETC...
-##OCTAVO GARDO 
+## OCTAVO GARDO 
  *Daniela Leon
 ## NOVENO GRADO
 * Daniela Leon, Alexis, Maikel, Tatiana, Anyeline, Mariangel, Dania, Samuel ETC...
